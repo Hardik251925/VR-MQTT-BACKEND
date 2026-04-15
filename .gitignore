@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+certs/
+mosquitto_local.conf
+mosquitto_local.txt
